@@ -61,21 +61,29 @@ submission
 ├── data_dashboard.csv
 ├── README.md
 ├── requirements.txt
-└── username_dicoding-dashboard.png
+└── marsello_ormanda-dashboard.png
 ```
 
 ## Business Dashboard
-Dashboard dibuat menggunakan **Looker Studio** dengan sumber data `data_dashboard.csv` hasil notebook. Dashboard membantu pihak akademik memahami kondisi siswa secara keseluruhan sekaligus memantau siswa yang berisiko dropout.
+Dashboard dibuat menggunakan **Looker Studio** dengan sumber data `data_dashboard.csv` hasil notebook (diunggah ke Google Sheets). Dashboard membantu pihak akademik memahami kondisi siswa secara keseluruhan sekaligus memantau siswa aktif yang berisiko dropout. Dashboard terdiri dari dua halaman.
 
-Isi dashboard:
-- **Ringkasan utama**: jumlah siswa, dropout rate, graduate rate, dan jumlah siswa *Enrolled* yang terdeteksi berisiko.
-- **Faktor finansial**: dropout rate berdasarkan status pembayaran uang kuliah, status debtor, dan penerima beasiswa, serta segmentasi akademik × pembayaran.
-- **Faktor akademik**: dropout rate berdasarkan approval rate semester 1 dan perbandingan performa semester 1 dan 2.
-- **Faktor demografis dan pendaftaran**: dropout rate berdasarkan kelompok umur, jalur pendaftaran, program studi, waktu kuliah, dan kelengkapan data orang tua.
-- **Monitoring siswa berisiko**: sebaran tingkat risiko hasil model untuk siswa yang masih *Enrolled*.
+**Halaman 1 – Overview & Faktor Risiko**
+- **Ringkasan utama**: total siswa (4.424), jumlah dropout (1.421), dropout rate (32,1%), graduate rate (49,9%), dan jumlah siswa aktif yang terdeteksi berisiko (325).
+- **Komposisi status siswa**: Graduate, Dropout, dan Enrolled.
+- **Faktor akademik**: dropout rate berdasarkan approval rate semester 1. Siswa yang tidak lulus satu unit pun memiliki dropout rate sekitar 92%, sedangkan siswa yang lulus semua unit hanya sekitar 9%.
+- **Segmentasi akademik × pembayaran**: siswa berakademik baik tetapi menunggak tetap memiliki dropout rate sekitar 71%.
+- **Faktor finansial dan demografis**: dropout rate berdasarkan status pelunasan uang kuliah, beasiswa, kelompok usia, dan kelengkapan data orang tua.
+- **Program studi dan jalur pendaftaran**: dropout rate per program studi dan per jalur pendaftaran.
 - **Filter**: program studi, gender, waktu kuliah, dan status beasiswa.
 
-Link dashboard: **[ISI LINK LOOKER STUDIO]**
+**Halaman 2 – Monitoring Siswa Aktif**
+- Jumlah siswa aktif (*Enrolled*) dan siswa yang terdeteksi berisiko berdasarkan prediksi model.
+- Proporsi tingkat risiko siswa aktif.
+- Program studi dengan siswa berisiko terbanyak.
+- Siswa berisiko berdasarkan segmen akademik dan pembayaran. Dari 325 siswa aktif berisiko, 132 siswa memiliki akademik buruk tetapi pembayaran lancar (membutuhkan pendampingan akademik), sedangkan 36 siswa memiliki akademik baik tetapi menunggak (membutuhkan bantuan finansial).
+- Daftar siswa prioritas intervensi, diurutkan dari peluang dropout tertinggi.
+
+Link dashboard: https://datastudio.google.com/reporting/817b1dbe-4e19-43aa-b34c-b1e587464d69
 
 ## Menjalankan Sistem Machine Learning
 Prototype sistem machine learning berupa aplikasi **Sistem Peringatan Dini Dropout** yang dibuat dengan Streamlit. Aplikasi memiliki tiga menu:
