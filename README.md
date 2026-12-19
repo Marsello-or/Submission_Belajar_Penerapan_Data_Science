@@ -103,7 +103,7 @@ streamlit run app.py
 ```
 Aplikasi akan terbuka di browser pada alamat `http://localhost:8501`.
 
-Link prototype (Streamlit Community Cloud): **[ISI LINK STREAMLIT]**
+Link prototype (Streamlit Community Cloud): https://submissionbelajarpenerapandatascience-gqjqislpyvh3tqy2euzvu6.streamlit.app
 
 ## Conclusion
 1. **Tingkat dropout dan dampak finansial.** Sekitar 32% siswa dropout. Dengan rata-rata biaya SPP/UKT sekitar Rp3,18 juta per semester (BPS, Statistik Penunjang Pendidikan 2024) dan masa studi 8 semester, setiap siswa yang dropout setelah semester 2 menghilangkan sekitar Rp19,1 juta pendapatan, atau sekitar **Rp27,1 miliar** untuk seluruh siswa dropout dalam data.
